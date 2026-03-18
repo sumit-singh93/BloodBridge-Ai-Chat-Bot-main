@@ -12,7 +12,7 @@ const historyList = document.getElementById("history-list");
 const clearHistoryBtn = document.getElementById("clear-history");
 
 // Gemini API
-let GEMINI_API_KEY = "AIzaSyA55ofvc6YB2CEkGLA7hYU47p-_BHkxo_4";
+let GEMINI_API_KEY = "AIzaSyAp8fdRBapj4P4TRg2s-X6Nr6foiiWfxWQ";
 let GEMINI_MODEL = "gemini-2.5-flash";
 
 let chatHistory = [];
@@ -139,7 +139,7 @@ Provide helpful guidance about:
 - blood compatibility
 - finding blood banks
 - emergency blood help
-- myths about blood donation
+- myths about blood donation..
 
 Important blood resources in India:
 
